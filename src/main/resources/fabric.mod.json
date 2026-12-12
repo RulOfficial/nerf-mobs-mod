@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "nerfmobsmod",
+	"version": "${version}",
+	"name": "Nerf Mobs Mod",
+	"description": "Disables passive mob spawning and replaces the village iron golem structure.",
+	"authors": [
+		"Rul"
+	],
+	"contact": {
+		"sources": "https://github.com/RulOfficial/nerf-mobs-mod"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/nerfmobsmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"rul.nerfmobsmod.NerfMobsMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
