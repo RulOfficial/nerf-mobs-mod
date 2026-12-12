@@ -1,10 +1,10 @@
 # Nerf Mobs Mod
 
-A Fabric mod for Minecraft 1.21.4 that blocks natural passive mob spawns and prevents village iron golems from generating.
+A Fabric mod for Minecraft 1.21.1 that blocks natural passive mob spawns and prevents village iron golems from generating.
 
 ## Requirements
 
-- Minecraft 1.21.4
+- Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
 - Java 21 or later
